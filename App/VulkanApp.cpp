@@ -107,7 +107,7 @@ void VulkanApp::createCommandPool() {
 }
 
 void VulkanApp::createTextureImage() {
-    SDL_Surface* imageSurface = SDL_LoadBMP("cb.bmp");
+    SDL_Surface* imageSurface = SDL_LoadBMP("Data/Textures/cb.bmp");
     if (!imageSurface) {
         throw std::runtime_error(std::string("failed to load texture image cb.bmp: ") + SDL_GetError());
     }
